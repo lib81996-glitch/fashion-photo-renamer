@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+rename_mapping_*.csv
+_1440_output/
+input/
+output/
